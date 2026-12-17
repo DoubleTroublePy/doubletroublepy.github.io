@@ -119,6 +119,16 @@
       "badge": "piracy.gif",
       "alt": "piracy now",
       "title": "piracy is swag and you should do it"
-    }
+    },
+    {
+      "badge": "xenia_CGG_big.gif",
+      "alt": "xenia CGG",
+      "title": "The Choice of a GNU Generation"
+    },
+    {
+      "badge": "xeniatrans_now.gif",
+      "alt": "xenia trans now",
+      "title": "trans linux"
+    },
   ]
 }
