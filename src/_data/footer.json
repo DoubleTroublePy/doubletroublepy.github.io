@@ -121,14 +121,15 @@
       "title": "piracy is swag and you should do it"
     },
     {
-      "badge": "xenia_CGG_big.gif",
-      "alt": "xenia CGG",
-      "title": "The Choice of a GNU Generation"
-    },
-    {
       "badge": "xeniatrans_now.gif",
       "alt": "xenia trans now",
       "title": "trans linux"
     },
+    {
+      "badge": "archlinux.gif",
+      "alt": "arch linux",
+      "title": "i use arch btw",
+      "link": "https://archlinux.org/"
+    }
   ]
 }
